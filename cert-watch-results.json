@@ -1,19 +1,19 @@
 {
-  "gemeten_op": "2026-12-04T14:57:05.545893+00:00",
+  "gemeten_op": "2026-12-05T15:42:54.805484+00:00",
   "resultaten": {
     "frankvos.nl:443": {
-      "dagen_tot_verval": 28,
+      "dagen_tot_verval": 89,
       "drempel_overschreden": null,
       "hostname": "frankvos.nl",
-      "not_after": "2027-01-01T17:40:10+00:00",
+      "not_after": "2027-03-04T19:07:42+00:00",
       "ok": true,
       "port": 443,
       "protocol": "https",
-      "serial": "053E1EF94C42F557682EB889AE653ADB612F",
+      "serial": "06F065718A176BA7F73B44F5FA3020577EF6",
       "terugval": null
     },
     "hub.frankvos.nl:443": {
-      "dagen_tot_verval": 30,
+      "dagen_tot_verval": 29,
       "drempel_overschreden": null,
       "hostname": "hub.frankvos.nl",
       "not_after": "2027-01-04T10:06:11+00:00",
@@ -24,29 +24,29 @@
       "terugval": null
     },
     "mail.frankvos.nl:443": {
-      "dagen_tot_verval": 28,
+      "dagen_tot_verval": 89,
       "drempel_overschreden": null,
       "hostname": "mail.frankvos.nl",
-      "not_after": "2027-01-01T17:40:10+00:00",
+      "not_after": "2027-03-04T19:07:42+00:00",
       "ok": true,
       "port": 443,
       "protocol": "https",
-      "serial": "053E1EF94C42F557682EB889AE653ADB612F",
+      "serial": "06F065718A176BA7F73B44F5FA3020577EF6",
       "terugval": null
     },
     "mail.frankvos.nl:993": {
-      "dagen_tot_verval": 28,
+      "dagen_tot_verval": 89,
       "drempel_overschreden": null,
       "hostname": "mail.frankvos.nl",
-      "not_after": "2027-01-01T17:40:10+00:00",
+      "not_after": "2027-03-04T19:07:42+00:00",
       "ok": true,
       "port": 993,
       "protocol": "imaps",
-      "serial": "053E1EF94C42F557682EB889AE653ADB612F",
+      "serial": "06F065718A176BA7F73B44F5FA3020577EF6",
       "terugval": null
     },
     "mail.uptimepilot.nl:993": {
-      "dagen_tot_verval": 40,
+      "dagen_tot_verval": 39,
       "drempel_overschreden": null,
       "hostname": "mail.uptimepilot.nl",
       "not_after": "2027-01-14T02:20:20+00:00",
@@ -57,7 +57,7 @@
       "terugval": null
     },
     "mcp.frankvos.nl:443": {
-      "dagen_tot_verval": 87,
+      "dagen_tot_verval": 86,
       "drempel_overschreden": null,
       "hostname": "mcp.frankvos.nl",
       "not_after": "2027-03-01T17:56:10+00:00",
@@ -68,7 +68,7 @@
       "terugval": null
     },
     "ops.uptimepilot.nl:443": {
-      "dagen_tot_verval": 31,
+      "dagen_tot_verval": 30,
       "drempel_overschreden": null,
       "hostname": "ops.uptimepilot.nl",
       "not_after": "2027-01-05T09:07:40+00:00",
@@ -79,7 +79,7 @@
       "terugval": null
     },
     "ops2.uptimepilot.nl:443": {
-      "dagen_tot_verval": 31,
+      "dagen_tot_verval": 30,
       "drempel_overschreden": null,
       "hostname": "ops2.uptimepilot.nl",
       "not_after": "2027-01-05T09:07:40+00:00",
@@ -90,18 +90,18 @@
       "terugval": null
     },
     "pop.frankvos.nl:995": {
-      "dagen_tot_verval": 28,
+      "dagen_tot_verval": 89,
       "drempel_overschreden": null,
       "hostname": "pop.frankvos.nl",
-      "not_after": "2027-01-01T17:40:10+00:00",
+      "not_after": "2027-03-04T19:07:42+00:00",
       "ok": true,
       "port": 995,
       "protocol": "pop3s",
-      "serial": "053E1EF94C42F557682EB889AE653ADB612F",
+      "serial": "06F065718A176BA7F73B44F5FA3020577EF6",
       "terugval": null
     },
     "pop.uptimepilot.nl:995": {
-      "dagen_tot_verval": 40,
+      "dagen_tot_verval": 39,
       "drempel_overschreden": null,
       "hostname": "pop.uptimepilot.nl",
       "not_after": "2027-01-14T02:20:20+00:00",
@@ -112,18 +112,18 @@
       "terugval": null
     },
     "smtp.frankvos.nl:587": {
-      "dagen_tot_verval": 28,
+      "dagen_tot_verval": 89,
       "drempel_overschreden": null,
       "hostname": "smtp.frankvos.nl",
-      "not_after": "2027-01-01T17:40:10+00:00",
+      "not_after": "2027-03-04T19:07:42+00:00",
       "ok": true,
       "port": 587,
       "protocol": "smtp-starttls",
-      "serial": "053E1EF94C42F557682EB889AE653ADB612F",
+      "serial": "06F065718A176BA7F73B44F5FA3020577EF6",
       "terugval": null
     },
     "smtp.uptimepilot.nl:587": {
-      "dagen_tot_verval": 40,
+      "dagen_tot_verval": 39,
       "drempel_overschreden": null,
       "hostname": "smtp.uptimepilot.nl",
       "not_after": "2027-01-14T02:20:20+00:00",
@@ -134,7 +134,7 @@
       "terugval": null
     },
     "uptimepilot.nl:443": {
-      "dagen_tot_verval": 40,
+      "dagen_tot_verval": 39,
       "drempel_overschreden": null,
       "hostname": "uptimepilot.nl",
       "not_after": "2027-01-14T02:20:20+00:00",
@@ -145,14 +145,14 @@
       "terugval": null
     },
     "webmail.frankvos.nl:443": {
-      "dagen_tot_verval": 28,
+      "dagen_tot_verval": 89,
       "drempel_overschreden": null,
       "hostname": "webmail.frankvos.nl",
-      "not_after": "2027-01-01T17:40:10+00:00",
+      "not_after": "2027-03-04T19:07:42+00:00",
       "ok": true,
       "port": 443,
       "protocol": "https",
-      "serial": "053E1EF94C42F557682EB889AE653ADB612F",
+      "serial": "06F065718A176BA7F73B44F5FA3020577EF6",
       "terugval": null
     }
   }
