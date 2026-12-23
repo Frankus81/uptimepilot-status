@@ -1,8 +1,8 @@
 {
-  "gemeten_op": "2026-12-22T14:12:15.278014+00:00",
+  "gemeten_op": "2026-12-23T13:56:31.481880+00:00",
   "resultaten": {
     "frankvos.nl:443": {
-      "dagen_tot_verval": 72,
+      "dagen_tot_verval": 71,
       "drempel_overschreden": null,
       "hostname": "frankvos.nl",
       "not_after": "2027-03-04T19:07:42+00:00",
@@ -13,7 +13,7 @@
       "terugval": null
     },
     "hub.frankvos.nl:443": {
-      "dagen_tot_verval": 73,
+      "dagen_tot_verval": 72,
       "drempel_overschreden": null,
       "hostname": "hub.frankvos.nl",
       "not_after": "2027-03-05T16:24:37+00:00",
@@ -24,7 +24,7 @@
       "terugval": null
     },
     "mail.frankvos.nl:443": {
-      "dagen_tot_verval": 72,
+      "dagen_tot_verval": 71,
       "drempel_overschreden": null,
       "hostname": "mail.frankvos.nl",
       "not_after": "2027-03-04T19:07:42+00:00",
@@ -35,7 +35,7 @@
       "terugval": null
     },
     "mail.frankvos.nl:993": {
-      "dagen_tot_verval": 72,
+      "dagen_tot_verval": 71,
       "drempel_overschreden": null,
       "hostname": "mail.frankvos.nl",
       "not_after": "2027-03-04T19:07:42+00:00",
@@ -46,18 +46,14 @@
       "terugval": null
     },
     "mail.uptimepilot.nl:993": {
-      "dagen_tot_verval": 79,
-      "drempel_overschreden": null,
+      "fout": "geen certificaat ontvangen (exit=1): 4037822AB27F0000:error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()\n4037822AB27F0000:error:10000067:BIO routines:BIO_connect:connect error:../crypto/bio/bio_sock2.c:185:\n4037822AB27F0000:error:80000065:system library:BIO_connect:Network is un",
       "hostname": "mail.uptimepilot.nl",
-      "not_after": "2027-03-12T03:05:52+00:00",
-      "ok": true,
+      "ok": false,
       "port": 993,
-      "protocol": "imaps",
-      "serial": "05C44205034B7DA39D86D11EB4121C77A296",
-      "terugval": null
+      "protocol": "imaps"
     },
     "mcp.frankvos.nl:443": {
-      "dagen_tot_verval": 69,
+      "dagen_tot_verval": 68,
       "drempel_overschreden": null,
       "hostname": "mcp.frankvos.nl",
       "not_after": "2027-03-01T17:56:10+00:00",
@@ -68,29 +64,21 @@
       "terugval": null
     },
     "ops.uptimepilot.nl:443": {
-      "dagen_tot_verval": 73,
-      "drempel_overschreden": null,
+      "fout": "geen certificaat ontvangen (exit=1): 40B70886287F0000:error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()\n40B70886287F0000:error:10000067:BIO routines:BIO_connect:connect error:../crypto/bio/bio_sock2.c:185:\n40B70886287F0000:error:80000065:system library:BIO_connect:Network is un",
       "hostname": "ops.uptimepilot.nl",
-      "not_after": "2027-03-06T10:11:28+00:00",
-      "ok": true,
+      "ok": false,
       "port": 443,
-      "protocol": "https",
-      "serial": "056F5AF81A2E83BBBF18D26F2A3F04795A1F",
-      "terugval": null
+      "protocol": "https"
     },
     "ops2.uptimepilot.nl:443": {
-      "dagen_tot_verval": 73,
-      "drempel_overschreden": null,
+      "fout": "geen certificaat ontvangen (exit=1): 4007057DC27F0000:error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()\n4007057DC27F0000:error:10000067:BIO routines:BIO_connect:connect error:../crypto/bio/bio_sock2.c:185:\n4007057DC27F0000:error:80000065:system library:BIO_connect:Network is un",
       "hostname": "ops2.uptimepilot.nl",
-      "not_after": "2027-03-06T10:11:28+00:00",
-      "ok": true,
+      "ok": false,
       "port": 443,
-      "protocol": "https",
-      "serial": "056F5AF81A2E83BBBF18D26F2A3F04795A1F",
-      "terugval": null
+      "protocol": "https"
     },
     "pop.frankvos.nl:995": {
-      "dagen_tot_verval": 72,
+      "dagen_tot_verval": 71,
       "drempel_overschreden": null,
       "hostname": "pop.frankvos.nl",
       "not_after": "2027-03-04T19:07:42+00:00",
@@ -101,18 +89,14 @@
       "terugval": null
     },
     "pop.uptimepilot.nl:995": {
-      "dagen_tot_verval": 79,
-      "drempel_overschreden": null,
+      "fout": "geen certificaat ontvangen (exit=1): 40A73267177F0000:error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()\n40A73267177F0000:error:10000067:BIO routines:BIO_connect:connect error:../crypto/bio/bio_sock2.c:185:\n40A73267177F0000:error:80000065:system library:BIO_connect:Network is un",
       "hostname": "pop.uptimepilot.nl",
-      "not_after": "2027-03-12T03:05:52+00:00",
-      "ok": true,
+      "ok": false,
       "port": 995,
-      "protocol": "pop3s",
-      "serial": "05C44205034B7DA39D86D11EB4121C77A296",
-      "terugval": null
+      "protocol": "pop3s"
     },
     "smtp.frankvos.nl:587": {
-      "dagen_tot_verval": 72,
+      "dagen_tot_verval": 71,
       "drempel_overschreden": null,
       "hostname": "smtp.frankvos.nl",
       "not_after": "2027-03-04T19:07:42+00:00",
@@ -123,29 +107,21 @@
       "terugval": null
     },
     "smtp.uptimepilot.nl:587": {
-      "dagen_tot_verval": 79,
-      "drempel_overschreden": null,
+      "fout": "geen certificaat ontvangen (exit=1): 4087A87E427F0000:error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()\n4087A87E427F0000:error:10000067:BIO routines:BIO_connect:connect error:../crypto/bio/bio_sock2.c:185:\n4087A87E427F0000:error:80000065:system library:BIO_connect:Network is un",
       "hostname": "smtp.uptimepilot.nl",
-      "not_after": "2027-03-12T03:05:52+00:00",
-      "ok": true,
+      "ok": false,
       "port": 587,
-      "protocol": "smtp-starttls",
-      "serial": "05C44205034B7DA39D86D11EB4121C77A296",
-      "terugval": null
+      "protocol": "smtp-starttls"
     },
     "uptimepilot.nl:443": {
-      "dagen_tot_verval": 79,
-      "drempel_overschreden": null,
+      "fout": "geen certificaat ontvangen (exit=1): 40B7641B3E7F0000:error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()\n40B7641B3E7F0000:error:10000067:BIO routines:BIO_connect:connect error:../crypto/bio/bio_sock2.c:185:\n40B7641B3E7F0000:error:80000065:system library:BIO_connect:Network is un",
       "hostname": "uptimepilot.nl",
-      "not_after": "2027-03-12T03:05:52+00:00",
-      "ok": true,
+      "ok": false,
       "port": 443,
-      "protocol": "https",
-      "serial": "05C44205034B7DA39D86D11EB4121C77A296",
-      "terugval": null
+      "protocol": "https"
     },
     "webmail.frankvos.nl:443": {
-      "dagen_tot_verval": 72,
+      "dagen_tot_verval": 71,
       "drempel_overschreden": null,
       "hostname": "webmail.frankvos.nl",
       "not_after": "2027-03-04T19:07:42+00:00",
