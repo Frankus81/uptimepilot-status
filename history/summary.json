@@ -4,43 +4,47 @@
     "url": "https://uptimepilot.nl/",
     "icon": "https://icons.duckduckgo.com/ip3/uptimepilot.nl.ico",
     "slug": "uptime-pilot",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 851,
     "timeDay": 877,
-    "timeWeek": 916,
+    "timeWeek": 913,
     "timeMonth": 840,
     "timeYear": 851,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-23": 1
+    }
   },
   {
     "name": "UptimePilot Analytics",
     "url": "https://analytics.uptimepilot.nl/script.js",
     "icon": "https://icons.duckduckgo.com/ip3/analytics.uptimepilot.nl.ico",
     "slug": "uptime-pilot-analytics",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 584,
     "timeDay": 489,
-    "timeWeek": 637,
+    "timeWeek": 636,
     "timeMonth": 610,
     "timeYear": 584,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-23": 0
+    }
   },
   {
     "name": "Platform",
     "url": "https://ops2.uptimepilot.nl/health",
     "icon": "https://icons.duckduckgo.com/ip3/ops2.uptimepilot.nl.ico",
     "slug": "platform",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -48,7 +52,7 @@
     "uptimeYear": "100.00%",
     "time": 574,
     "timeDay": 499,
-    "timeWeek": 640,
+    "timeWeek": 639,
     "timeMonth": 580,
     "timeYear": 574,
     "dailyMinutesDown": {}
